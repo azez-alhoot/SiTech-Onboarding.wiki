@@ -8,7 +8,7 @@
 
 - [Database Schema](https://lucid.app/lucidchart/8df874fc-ea9f-47df-85f3-c52e029f2ab8/view?page=m-5o7ONTd-nK#)
 
-- [Wireframe]()
+- [Wireframe](https://whimsical.com/new-stars-project-wireframe-2TSGrD9HbYhar9V9DV2Hu3@AhRp651J2qqGaLNkDtjnnDA47)
 
 - [MVP/Stretch Goals](https://docs.google.com/document/d/12ixIeDk_TeRkj8Ya48jAqeWxoHSMUjpOPmAtnPztwcI/edit?usp=sharing)
 
