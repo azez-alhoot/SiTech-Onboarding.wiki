@@ -10,4 +10,4 @@
 
 - [Wireframe]()
 
-- [MVP/Stretch Goals]()
+- [MVP/Stretch Goals](https://docs.google.com/document/d/12ixIeDk_TeRkj8Ya48jAqeWxoHSMUjpOPmAtnPztwcI/edit?usp=sharing)
