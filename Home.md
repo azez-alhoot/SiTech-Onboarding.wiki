@@ -12,4 +12,4 @@
 
 - [MVP/Stretch Goals](https://docs.google.com/document/d/12ixIeDk_TeRkj8Ya48jAqeWxoHSMUjpOPmAtnPztwcI/edit?usp=sharing)
 
-- [Technologies Used]()
+- [Technologies Used](https://docs.google.com/document/d/1_k1FGiuJHkDlu8K4GW9lT0D5OcOEnqFFBB42dB22jwA/edit?usp=sharing)
